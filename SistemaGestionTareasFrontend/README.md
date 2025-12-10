@@ -22,11 +22,11 @@ Angular 20:
 
 ### 1. Clonar el repositorio
 
-    git clone https://github.com/tu-usuario/tu-repo.git
+    git clone https://github.com/jcadavid52/PruebaTecnicaOnOffRepository.git
 
 ### 2. Entrar en la carpeta del proyecto
 
-    cd gestion-tareas-web
+    cd SistemaGestionTareasFrontend
 
 ### 3. Instalar dependencias
 
@@ -34,7 +34,7 @@ Angular 20:
 
 ### 4. Configurar la API
 
-Modificar la URI de la API en las variables de entorno del proyecto
+Modificar la URI de la API en las variables de entorno del proyecto en caso de ser necesario, el puerto que llama al backend está por defecto por https puerto: 7122
 (`environment.development.ts`).
 
 ------------------------------------------------------------------------

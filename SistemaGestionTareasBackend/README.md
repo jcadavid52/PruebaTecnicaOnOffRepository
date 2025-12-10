@@ -1,4 +1,4 @@
-# SistemaBackendTareasRepository
+# Sistema Backend Gestión Tareas
 
 Backend para un sistema de gestión de tareas --- API y lógica del
 servidor.
@@ -6,8 +6,8 @@ servidor.
 ## 📄 Descripción
 
 Este proyecto implementa la lógica backend de un sistema para la gestión
-de tareas.\
-Incluye una arquitectura organizada con proyectos separados para la API,
+de tareas usando .Net 9 con C# y base de datos SQL Server.\
+Incluye una arquitectura limpia organizada con proyectos separados(capas) para la API,
 la lógica de negocio y las pruebas unitarias.
 
 ------------------------------------------------------------------------
@@ -37,10 +37,13 @@ la lógica de negocio y las pruebas unitarias.
 ### 1. Clonar el repositorio
 
 ``` bash
-git clone https://github.com/jcadavid52/SistemaBackendTareasRepository.git
+git clone https://github.com/jcadavid52/PruebaTecnicaOnOffRepository.git
 ```
 
 ### 2. Abrir la solución
+
+Entrar en la carpeta del proyecto
+cd SistemaGestionTareasBackend
 
 Abre **SistemaGestionTareas.sln** en tu IDE preferido.
 
@@ -55,6 +58,9 @@ dotnet restore
 ``` bash
 dotnet run --project src/SistemaGestionTareas.Api
 ```
+# Nota
+
+ el proyecto por https se ejecutará en el puerto 7122 y por http en el puerto 5224
 
 ------------------------------------------------------------------------
 
