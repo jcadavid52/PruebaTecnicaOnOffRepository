@@ -1,0 +1,14 @@
+<div class="dark:bg-gray-800">
+ 
+
+  <ul>
+    @for (task of taskList; track task.id) {
+    <app-task-component [task]="task"></app-task-component>
+    } @empty {
+    <p>No se encontraron tareas.</p>
+    }
+  </ul>
+
+</div>
+
+
